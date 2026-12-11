@@ -22,7 +22,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: ⚙️ Setup
-        uses: containerbase/internal-tools/setup@5f699aabde4d0b9a387bc2b3ef834f079643e59b # v5.5.8
+        uses: containerbase/internal-tools/setup@3f63696c9e75a9501e356821ae2011330fa04f5b # v5.5.9
         with:
           save-cache: true
 
@@ -38,7 +38,7 @@ jobs:
 
     steps:
       - name: ⚙️ Setup
-        uses: containerbase/internal-tools/setup@5f699aabde4d0b9a387bc2b3ef834f079643e59b # v5.5.8
+        uses: containerbase/internal-tools/setup@3f63696c9e75a9501e356821ae2011330fa04f5b # v5.5.9
 
       - name: lint
         run: |
@@ -67,7 +67,7 @@ jobs:
 
     steps:
       - name: ⚙️ Setup
-        uses: containerbase/internal-tools/setup@5f699aabde4d0b9a387bc2b3ef834f079643e59b # v5.5.8
+        uses: containerbase/internal-tools/setup@3f63696c9e75a9501e356821ae2011330fa04f5b # v5.5.9
 
       - name: test
         run: |
@@ -98,7 +98,7 @@ jobs:
       - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
 
       - name: ⚙️ Setup
-        uses: containerbase/internal-tools/setup@5f699aabde4d0b9a387bc2b3ef834f079643e59b # v5.5.8
+        uses: containerbase/internal-tools/setup@3f63696c9e75a9501e356821ae2011330fa04f5b # v5.5.9
         with:
           checkout: false
 
